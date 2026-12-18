@@ -1,0 +1,22 @@
+ReCo inference for LIBERO
+Licensing and attribution notices
+
+This file records the license notices supplied with the bundled components.
+No additional license is granted here for the original ReCo code or for
+model weights. No project-wide license has been specified.
+
+LeRobot
+    See source/lerobot/LICENSE for the Apache License 2.0 text and the
+    additional copyright and license notices for incorporated components.
+    The DiTFlow MT implementation in
+    source/lerobot/policies/dit_flow_mt/modeling_dit_flow_mt.py
+    also contains an MIT license reference. Retain the file-level notices.
+
+PEFT
+    See source/peft/LICENSE for the Apache License 2.0 text and retain the
+    notices in the individual source files.
+
+Model resources
+    See models/ditflow_backbone/README.md and the model documentation under
+    assets/huggingface/hub/. Checkpoint files are distributed separately
+    from this source tree.

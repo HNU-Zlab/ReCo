@@ -1,0 +1,78 @@
+{
+  "_module_configs": {
+    ".*velocity_net.cond_proj": {
+      "add_zero_init_conv_layer": false,
+      "batch_first": true,
+      "discriminator_cfg": {
+        "batch_first": true,
+        "feature_dim": 2576,
+        "feature_fusion": false,
+        "fused_feature_dim": null,
+        "hidden_dim": 256,
+        "latent_dim": 128,
+        "lora_alpha": 32,
+        "lora_rank": 32,
+        "max_batches_tracked": 2000,
+        "momentum": 0.1,
+        "num_tokens": 16,
+        "type": "autoencoder",
+        "use_lora": false,
+        "use_momentum": true
+      },
+      "feature_dim": 2576,
+      "func_adapter_cfg": {
+        "hidden_dim": 1024,
+        "lora_alpha": 32,
+        "lora_rank": 32,
+        "use_lora": false
+      },
+      "out_feature_dim": 512,
+      "pattern": ".*velocity_net.cond_proj",
+      "use_trainable_copy": false
+    }
+  },
+  "add_zero_init_conv_layer": false,
+  "auto_mapping": {
+    "base_model_class": "PeftWrapperPolicy",
+    "parent_library": "lerobot.scripts.clare"
+  },
+  "base_model_name_or_path": null,
+  "batch_first": true,
+  "discriminator_cfg": {
+    "batch_first": true,
+    "feature_dim": 2576,
+    "feature_fusion": false,
+    "fused_feature_dim": null,
+    "hidden_dim": 256,
+    "latent_dim": 128,
+    "lora_alpha": 32,
+    "lora_rank": 32,
+    "max_batches_tracked": 2000,
+    "momentum": 0.1,
+    "num_tokens": 16,
+    "type": "autoencoder",
+    "use_lora": false,
+    "use_momentum": true
+  },
+  "feature_dim": 2576,
+  "func_adapter_cfg": {
+    "hidden_dim": 1024,
+    "lora_alpha": 32,
+    "lora_rank": 32,
+    "use_lora": false
+  },
+  "inference_mode": true,
+  "num_learned_task": 10,
+  "out_feature_dim": 512,
+  "peft_type": "CLARE",
+  "revision": null,
+  "structure": {
+    "policy.dit_flow.velocity_net.cond_proj.0": [
+      10,
+      10
+    ]
+  },
+  "target_modules": ".*velocity_net.cond_proj",
+  "task_type": null,
+  "use_trainable_copy": false
+}
